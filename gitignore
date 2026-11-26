@@ -1,0 +1,25 @@
+# Compiled output
+*.class
+build/
+dist/
+out/
+
+# NetBeans local settings (machine-specific)
+nbproject/private/
+
+# Runtime data created by the app (contains phone numbers and messages)
+message.json
+messages stored.json
+*.json
+
+# Logs
+*.log
+
+# Other IDEs
+.idea/
+*.iml
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
